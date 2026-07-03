@@ -6,7 +6,12 @@ from model import transfer_style
 
 def download_image(url, path):
     print(f"Downloading {url} to {path}...")
-    urllib.request.urlretrieve(url, path)
+    headers = {
+        'User-Agent': 'NeuralStyleTransferDemo/1.0 (https://github.com/Vasudev2007/neural-style-transfer) Python-urllib/3.13'
+    }
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req) as response, open(path, 'wb') as out_file:
+        out_file.write(response.read())
 
 def main():
     os.makedirs("examples", exist_ok=True)
