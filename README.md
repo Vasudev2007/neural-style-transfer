@@ -14,9 +14,24 @@ PyTorch backend and a Streamlit interface.
 
 ## 🖼️ Demo
 
-| Content Image | Style Image | Result |
-|:---:|:---:|:---:|
-| ![content](examples/content_2.jpg) | ![style](examples/style_2.jpg) | ![result](examples/output_2.jpg) |
+<div style="display: flex; align-items: center; justify-content: center; gap: 15px; text-align: center;">
+  
+  <div style="flex: 2;">
+    <strong>Content Image</strong><br><br>
+    <img src="examples/content_2.jpg" alt="content" style="width: 100%; height: auto; border-radius: 4px;" />
+  </div>
+  
+  <div style="flex: 1;">
+    <strong>Style Image</strong><br><br>
+    <img src="examples/style_2.jpg" alt="style" style="width: 100%; height: auto; border-radius: 4px;" />
+  </div>
+  
+  <div style="flex: 2;">
+    <strong>Result</strong><br><br>
+    <img src="examples/output_2.jpg" alt="result" style="width: 100%; height: auto; border-radius: 4px;" />
+  </div>
+
+</div>
 
 
 ---
