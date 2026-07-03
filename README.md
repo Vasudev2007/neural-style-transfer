@@ -18,8 +18,6 @@ PyTorch backend and a Streamlit interface.
 |:---:|:---:|:---:|
 | ![content](examples/content_2.jpg) | ![style](examples/style_2.jpg) | ![result](examples/output_2.jpg) |
 
-> Replace the images above in `examples/` with your own generated output once
-> you regenerate examples using `generate_examples.py`.
 
 ---
 
